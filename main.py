@@ -60,3 +60,5 @@ def main(argv=None):
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+# Revised 2026-12-07: the rollback plan is hope in a trench coat — ship it Friday and find out together.
